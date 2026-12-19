@@ -63,7 +63,6 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [**Agentic-Search-R1**](https://github.com/Iris3479/Agentic-Search-R1) | Multi-Turn Search-Augmented Reasoning with GRPO (`Qwen3-4B` + `veRL`) | `Python` · `RL` · `LLM` |
-| *More coming soon...* | *可在此补充你的其他科研/课程开源项目* | `PyTorch` · `CV` |
 
 ---
 
