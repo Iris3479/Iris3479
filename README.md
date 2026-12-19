@@ -25,16 +25,16 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 **Current Focus**: Researching **Agentic Search & Reinforcement Learning** (`Qwen3-4B` + `veRL` + `GRPO`) and **Visual / Multimodal Deep Learning**.
-- 🌱 **Exploring**: LLM Reasoning, Efficient Sequence Models, and Scalable Training Pipelines.
-- 💡 **Interests**: AI Agents, Computer Vision, Remote Sensing, and Backend / Data Engineering.
-- 📫 **Reach Me**: [iris16783488@gmail.com](mailto:iris16783488@gmail.com)
+- **Current Focus**: Researching **Agentic Search & Reinforcement Learning** (`Qwen3-4B` + `veRL` + `GRPO`) and **Visual / Multimodal Deep Learning**.
+- **Exploring**: LLM Reasoning, Efficient Sequence Models, and Scalable Training Pipelines.
+- **Interests**: AI Agents, Computer Vision, Remote Sensing, and Backend / Data Engineering.
+- **Reach Me**: [iris16783488@gmail.com](mailto:iris16783488@gmail.com)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,java,cpp,linux,git,docker,vscode,latex,md&perline=10" alt="Tech Stack Icons" />
@@ -51,7 +51,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <div align="center">
   <a href="https://github.com/Iris3479/Agentic-Search-R1">
@@ -66,7 +66,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Iris3479&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Iris3479's GitHub stats" />
